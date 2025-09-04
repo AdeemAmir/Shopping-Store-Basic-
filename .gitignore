@@ -1,0 +1,5 @@
+/node_modules
+/_bkup
+.env
+.dev.env
+.prod.env
